@@ -1,0 +1,102 @@
+/* FN SOLUTIONS — css/contact.css */
+.cta-section {
+    background: var(--bg-dark);
+    position: relative;
+    overflow: hidden
+}
+
+.cta-bg {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(255, 255, 255, .02) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .02) 1px, transparent 1px);
+    background-size: 48px 48px
+}
+
+.cta-glow {
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(37, 99, 235, .15) 0%, transparent 65%);
+    pointer-events: none
+}
+
+.cta-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    position: relative;
+    z-index: 2
+}
+
+.cta-text h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 3vw, 2.8rem);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.1;
+    letter-spacing: -.03em;
+    margin-bottom: var(--space-4)
+}
+
+.cta-text h2 .accent {
+    color: var(--brand-300)
+}
+
+.cta-text p {
+    font-size: .86rem;
+    color: rgba(255, 255, 255, .55);
+    line-height: 1.75
+}
+
+.cta-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3)
+}
+
+.cta-field {
+    background: rgba(255, 255, 255, .07);
+    border: 1.5px solid rgba(255, 255, 255, .12);
+    color: var(--white);
+    border-radius: var(--r-sm);
+    padding: 13px 16px;
+    font-size: .86rem;
+    font-family: var(--font-body);
+    transition: all var(--t-base);
+    appearance: none;
+    width: 100%
+}
+
+.cta-field:focus {
+    border-color: var(--brand-400);
+    background: rgba(255, 255, 255, .1);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, .15);
+    outline: none
+}
+
+.cta-field::placeholder {
+    color: rgba(255, 255, 255, .3)
+}
+
+.cta-field option {
+    background: var(--brand-800);
+    color: var(--white)
+}
+
+.cta-disclaimer {
+    font-size: .7rem;
+    color: rgba(255, 255, 255, .3);
+    letter-spacing: .03em
+}
+
+@media(max-width:900px) {
+    .cta-inner {
+        grid-template-columns: 1fr;
+        gap: 40px
+    }
+}

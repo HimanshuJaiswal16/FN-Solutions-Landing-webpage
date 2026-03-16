@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="FN Solutions — Fiber broadband internet provider expanding across Delhi. Plans from ₹499/month with speeds up to 500 Mbps." />
+  <title>FN Solutions — Fiber Internet Provider, Delhi</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/how-it-works.css" />
+  <link rel="stylesheet" href="css/plans.css" />
+  <link rel="stylesheet" href="css/features.css" />
+  <link rel="stylesheet" href="css/coverage.css" />
+  <link rel="stylesheet" href="css/testimonials.css" />
+  <link rel="stylesheet" href="css/team.css" />
+  <link rel="stylesheet" href="css/faq.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/fab.css" />
+</head>
+
+<body>
+
+  <!-- ═══════ NAVBAR ═══════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <div class="wrap nav-inner">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">FN</div>
+        <div class="nav-logo-text">
+          <span class="fn">FN</span><span class="sol"> Solutions</span>
+          <span class="nav-logo-tag">Delhi · Home</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#coverage">Coverage</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="network-booster.html" class="active">Network Booster</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Get Connected</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+
+  <!-- ═══════ HERO ══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow-2"></div>
+    <div class="wrap hero-inner">
+
+      <div class="hero-text">
+        <div class="hero-badge"><span class="status-dot live"></span>Currently Live in Naraina, New Delhi</div>
+        <h1 class="hero-title">Fiber Internet<span class="line-accent">Expanding Across Delhi.</span></h1>
+        <p class="hero-sub">FN Solutions is a growing Delhi fiber broadband provider, currently live in Naraina — with
+          symmetric speeds up to 500 Mbps, zero throttling, and a local support team that actually picks up the phone.
+        </p>
+        <div class="hero-actions">
+          <a href="#plans" class="btn btn-primary btn-lg">View Plans</a>
+          <a href="#coverage" class="btn btn-ghost-white btn-lg">Check Coverage</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-val"><span>500</span><em>+</em></div>
+            <div class="hero-stat-label">Active Connections</div>
+          </div>
+          <div>
+            <div class="hero-stat-val"><span>500</span><em> Mbps</em></div>
+            <div class="hero-stat-label">Maximum Speed</div>
+          </div>
+          <div>
+            <div class="hero-stat-val"><span>99.9</span><em>%</em></div>
+            <div class="hero-stat-label">Uptime SLA</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="perf-card">
+          <div class="perf-header">
+            <span class="perf-title">Live Network Performance</span>
+            <div class="perf-live"><span class="perf-live-dot"></span><span class="perf-live-text">Live</span></div>
+          </div>
+          <div class="perf-body">
+            <div class="perf-speed">
+              <div class="perf-speed-num" id="liveSpd">487</div>
+              <div class="perf-speed-unit">Mbps</div>
+            </div>
+            <div class="perf-speed-label">Current download · Diamond Pro tier</div>
+            <div class="perf-bars">
+              <div class="perf-bar-row"><span class="perf-bar-label">Download</span>
+                <div class="perf-bar-track">
+                  <div class="perf-bar-fill fill-blue" id="dlFill"></div>
+                </div><span class="perf-bar-val">487 Mbps</span>
+              </div>
+              <div class="perf-bar-row"><span class="perf-bar-label">Upload</span>
+                <div class="perf-bar-track">
+                  <div class="perf-bar-fill fill-teal" id="ulFill"></div>
+                </div><span class="perf-bar-val">481 Mbps</span>
+              </div>
+              <div class="perf-bar-row"><span class="perf-bar-label">Latency</span>
+                <div class="perf-bar-track">
+                  <div class="perf-bar-fill fill-green" id="pgFill"></div>
+                </div><span class="perf-bar-val">5 ms</span>
+              </div>
+            </div>
+            <div class="perf-tags">
+              <div class="perf-tag"><span class="tag-dot" style="background:#4ade80"></span>Network Stable</div>
+              <div class="perf-tag"><span class="tag-dot" style="background:#60a5fa"></span>IPv6 Active</div>
+              <div class="perf-tag"><span class="tag-dot" style="background:#a78bfa"></span>0% Packet Loss</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-float hero-float-1">
+          <div class="hf-label">Starting From</div>
+          <div class="hf-val">₹499/mo</div>
+          <div class="hf-sub">100 Mbps · Silver Plan</div>
+        </div>
+        <div class="hero-float hero-float-2">
+          <div class="hf-label">Install Time</div>
+          <div class="hf-val">Same Day</div>
+          <div class="hf-sub">In our live service areas</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════ METRICS BAND ══════════════════════════════════ -->
+  <div class="metrics-band">
+    <div class="wrap">
+      <div class="metrics-row">
+        <div class="metric-cell"><span class="metric-num" data-target="500" data-suf="+">0+</span><span
+            class="metric-desc">Active Connections</span></div>
+        <div class="metric-cell"><span class="metric-num" data-target="99.9" data-suf="%" data-dec="1">0%</span><span
+            class="metric-desc">Uptime Guarantee</span></div>
+        <div class="metric-cell"><span class="metric-num" data-target="500" data-suf=" Mbps">0</span><span
+            class="metric-desc">Max Speed</span></div>
+        <div class="metric-cell"><span class="metric-num" data-target="35" data-suf="+">0+</span><span
+            class="metric-desc">Plan Options</span></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════ ABOUT ══════════════════════════════════════════ -->
+  <section class="about section-pad-lg" id="about">
+    <div class="wrap about-inner">
+
+      <div class="about-visual reveal">
+        <div class="about-grid">
+          <div class="about-stat-card">
+            <div class="asc-val">500+</div>
+            <div class="asc-label">Connections</div>
+            <div class="asc-desc">Active subscribers in Naraina</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="asc-val">500 Mbps</div>
+            <div class="asc-label">Max Speed</div>
+            <div class="asc-desc">Symmetric fiber, upload = download</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="asc-val">₹499</div>
+            <div class="asc-label">Starting Price</div>
+            <div class="asc-desc">All-inclusive, no hidden charges</div>
+          </div>
+          <div class="about-stat-card">
+            <div class="asc-val">2015</div>
+            <div class="asc-label">Founded</div>
+            <div class="asc-desc">Growing Delhi's fiber network since 2015</div>
+          </div>
+        </div>
+        <div class="about-award">
+          <div class="award-icon">🏆</div>
+          <div>
+            <div class="award-val">Best Local ISP</div>
+            <div class="award-label">West Delhi · 2024</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-copy reveal" data-delay="200">
+        <div class="kicker">About Us</div>
+        <h2 class="headline headline-lg">A Local ISP <span class="accent">Built to Last.</span></h2>
+        <p class="body-lg" style="margin-top:16px;">FN Solutions was founded in Naraina with one purpose: to provide the
+          kind of fast, reliable, and honest broadband that large ISPs have failed to deliver to local residents and
+          businesses.</p>
+        <div class="about-pillars">
+          <div class="pillar-item"><span class="pillar-index">01</span>
+            <div>
+              <h4>Pure Fiber Infrastructure</h4>
+              <p>Every connection runs on optical fiber from our exchange directly to your door. No coaxial, no copper
+                last-mile.</p>
+            </div>
+          </div>
+          <div class="pillar-item"><span class="pillar-index">02</span>
+            <div>
+              <h4>Transparent Pricing</h4>
+              <p>The price you see is the price you pay. Zero activation fees, zero deposits, zero hidden clauses.</p>
+            </div>
+          </div>
+          <div class="pillar-item"><span class="pillar-index">03</span>
+            <div>
+              <h4>Local Support, Always</h4>
+              <p>Our engineers live and work in the areas they support. You speak to the person who can actually fix the
+                problem.</p>
+            </div>
+          </div>
+          <div class="pillar-item"><span class="pillar-index">04</span>
+            <div>
+              <h4>Rapid Expansion</h4>
+              <p>Starting from Naraina, we are methodically extending our network across West Delhi and beyond in 2025.
+              </p>
+            </div>
+          </div>
+        </div>
+        <a href="#plans" class="btn btn-primary" style="margin-top:8px;">Browse All Plans</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════ LIVE STATS BAR ════════════════════════════════ -->
+  <div class="live-bar">
+    <div class="wrap live-bar-inner">
+      <div class="live-bar-label"><span class="status-dot live"
+          style="background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.25);"></span>Live Network — Naraina</div>
+      <div class="live-bar-stats">
+        <div class="live-stat">
+          <div class="live-stat-val" id="liveUsers">500+</div>
+          <div class="live-stat-label">Active Connections</div>
+        </div>
+        <div class="live-stat">
+          <div class="live-stat-val"><span id="liveSpd2">487</span> Mbps</div>
+          <div class="live-stat-label">Avg Speed Now</div>
+        </div>
+        <div class="live-stat">
+          <div class="live-stat-val">100%</div>
+          <div class="live-stat-label">Uptime Today</div>
+        </div>
+        <div class="live-stat">
+          <div class="live-stat-val">&lt;6 ms</div>
+          <div class="live-stat-label">Avg Latency</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════ HOW IT WORKS ══════════════════════════════════ -->
+  <section class="how section-pad-lg" id="process">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">Process</div>
+        <h2 class="headline headline-lg">Online in <span class="accent">4 Steps.</span></h2>
+        <p class="body-lg" style="margin-top:12px;">From enquiry to live connection — often the same day in our active
+          service areas.</p>
+      </div>
+      <div class="steps-row">
+        <div class="step-card reveal" data-delay="100">
+          <div class="step-number">01</div>
+          <h3>Check Coverage</h3>
+          <p>Enter your pincode to instantly confirm fiber availability in Naraina and nearby West Delhi areas.</p>
+        </div>
+        <div class="step-card reveal" data-delay="200">
+          <div class="step-number">02</div>
+          <h3>Pick a Plan</h3>
+          <p>Choose from 35 plans across 5 tiers (Silver to Diamond Pro) with durations from 1 to 12+3 months.</p>
+        </div>
+        <div class="step-card reveal" data-delay="300">
+          <div class="step-number">03</div>
+          <h3>We Install It</h3>
+          <p>Our technicians schedule your fiber installation. Average completion is under 3 hours for residential
+            connections.</p>
+        </div>
+        <div class="step-card reveal" data-delay="400">
+          <div class="step-number">04</div>
+          <h3>Go Full Speed</h3>
+          <p>You're live — symmetric fiber at your chosen speed. No throttling, no FUP, no surprises from day one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ PLANS ═════════════════════════════════════════ -->
+  <section class="plans section-pad-lg" id="plans">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">Pricing</div>
+        <h2 class="headline headline-lg">35 Plans. <span class="accent">One Honest Price.</span></h2>
+        <p class="body-lg" style="margin-top:12px;">Select a speed tier and billing duration. All plans include free
+          installation, router, and unlimited data.</p>
+      </div>
+      <div class="plans-controls reveal">
+        <div id="planTabs" class="plan-tabs"></div>
+        <p class="plan-filter-label">Select speed tier · then duration below</p>
+      </div>
+      <div id="durationPills" class="duration-pills reveal" data-delay="100"></div>
+      <div id="plansGrid" class="plans-grid"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ FEATURES ══════════════════════════════════════ -->
+  <section class="features section-pad-lg" id="features">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">What You Get</div>
+        <h2 class="headline headline-lg">Every Plan. <span class="accent">Every Time.</span></h2>
+        <p class="body-lg" style="margin-top:12px;">Capabilities that come standard with every FN Solutions connection.
+        </p>
+      </div>
+      <div class="features-grid">
+        <div class="feat-card reveal" data-delay="100">
+          <div class="feat-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M8.5 2c0 0-1 2-1 4s2 4 4.5 4 4.5-2 4.5-4-1-4-1-4" />
+              <path d="M12 10v12M8 14h8M6 18h12" />
+            </svg></div>
+          <h3>Pure Fiber Optic</h3>
+          <p>Glass fiber from exchange to your premises. No copper, no degradation at any floor or distance.</p>
+        </div>
+        <div class="feat-card reveal" data-delay="150">
+          <div class="feat-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg></div>
+          <h3>Symmetric Speeds</h3>
+          <p>Upload equals download on every plan. Essential for video calls, cloud backups, and remote work.</p>
+        </div>
+        <div class="feat-card reveal" data-delay="200">
+          <div class="feat-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
+            </svg></div>
+          <h3>Zero Throttling</h3>
+          <p>No Fair Usage Policy. No speed reduction after any threshold. Your speed is constant every day.</p>
+        </div>
+        <div class="feat-card reveal" data-delay="100">
+          <div class="feat-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg></div>
+          <h3>Network Security</h3>
+          <p>DDoS protection, DNS-level filtering, and automatic router firmware updates on all plans.</p>
+        </div>
+        <div class="feat-card reveal" data-delay="150">
+          <div class="feat-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg></div>
+          <h3>Local Support Team</h3>
+          <p>Engineers on the ground in your area. Same-day fault visits — no national call centre.</p>
+        </div>
+        <div class="feat-card reveal" data-delay="200">
+          <div class="feat-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg></div>
+          <h3>Free Quality Router</h3>
+          <p>Dual-Band for Silver, Wi-Fi 6 for Gold Pro, Wi-Fi 6E Mesh system for Diamond Pro — included free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ COVERAGE ══════════════════════════════════════ -->
+  <section class="coverage section-pad-lg" id="coverage">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">Service Area</div>
+        <h2 class="headline headline-lg">Live in Naraina. <span class="accent">Growing Fast.</span></h2>
+        <p class="body-lg" style="margin-top:12px;">Currently serving Naraina and adjacent West Delhi localities. New
+          areas added regularly.</p>
+      </div>
+      <div class="coverage-inner">
+        <div class="reveal">
+          <div class="coverage-table-wrap">
+            <div class="ct-header"><span class="ct-header-title">Service Areas — Delhi NCR</span><span
+                class="ct-header-count">6 live · 3 coming soon</span></div>
+            <div class="ct-row">
+              <div>
+                <div class="ct-area">Naraina Village</div>
+                <div class="ct-zone">110028</div>
+              </div>
+              <div class="ct-status-live"><span class="status-dot live"></span>Live</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">4 ms</div>
+            </div>
+            <div class="ct-row">
+              <div>
+                <div class="ct-area">Naraina Industrial Area</div>
+                <div class="ct-zone">110028</div>
+              </div>
+              <div class="ct-status-live"><span class="status-dot live"></span>Live</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">5 ms</div>
+            </div>
+            <div class="ct-row">
+              <div>
+                <div class="ct-area">Naraina Phase I</div>
+                <div class="ct-zone">110015</div>
+              </div>
+              <div class="ct-status-live"><span class="status-dot live"></span>Live</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">4 ms</div>
+            </div>
+            <div class="ct-row">
+              <div>
+                <div class="ct-area">Naraina Phase II</div>
+                <div class="ct-zone">110028</div>
+              </div>
+              <div class="ct-status-live"><span class="status-dot live"></span>Live</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">5 ms</div>
+            </div>
+            <!-- <div class="ct-row">
+              <div>
+                <div class="ct-area">West Patel Nagar</div>
+                <div class="ct-zone">110025</div>
+              </div>
+              <div class="ct-status-live"><span class="status-dot live"></span>Live</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">6 ms</div>
+            </div> -->
+            <!-- <div class="ct-row">
+              <div>
+                <div class="ct-area">Rajouri Garden (partial)</div>
+                <div class="ct-zone">110027</div>
+              </div>
+              <div class="ct-status-live"><span class="status-dot live"></span>Live</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">6 ms</div>
+            </div>
+            <div class="ct-row">
+              <div>
+                <div class="ct-area">Karol Bagh</div>
+                <div class="ct-zone">110005</div>
+              </div>
+              <div class="ct-status-soon">Q2 2025</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">—</div>
+            </div>
+            <div class="ct-row">
+              <div>
+                <div class="ct-area">Moti Nagar</div>
+                <div class="ct-zone">110015</div>
+              </div>
+              <div class="ct-status-soon">Q3 2025</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">—</div>
+            </div>
+            <div class="ct-row">
+              <div>
+                <div class="ct-area">Punjabi Bagh</div>
+                <div class="ct-zone">110026</div>
+              </div>
+              <div class="ct-status-soon">Q4 2025</div>
+              <div style="font-size:.75rem;color:var(--text-muted)">—</div>
+            </div> -->
+          </div>
+        </div>
+        <div class="coverage-checker reveal" data-delay="200">
+          <div class="kicker">Pincode Lookup</div>
+          <h3>Is Your Area Covered?</h3>
+          <p>Enter your Delhi pincode to check availability instantly.</p>
+          <div class="pin-form">
+            <input type="text" id="pinInput" class="field" placeholder="e.g. 110028" maxlength="6"
+              inputmode="numeric" />
+            <button class="btn btn-primary" id="pinBtn">Check</button>
+          </div>
+          <div id="pinResult" class="alert"></div>
+          <div style="margin-top:24px;">
+            <p class="body-xs" style="margin-bottom:10px;letter-spacing:.06em;text-transform:uppercase;">Live pincodes —
+              click to test</p>
+            <div class="quick-pins">
+              <span class="qpin" data-pin="110028">110028 · Naraina</span>
+              <span class="qpin" data-pin="110015">110015 · Phase I</span>
+              <span class="qpin" data-pin="110025">110025 · W. Patel Nagar</span>
+              <span class="qpin" data-pin="110027">110027 · Rajouri Garden</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ TESTIMONIALS ══════════════════════════════════ -->
+  <section class="testimonials section-pad-lg" id="testimonials">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">Customer Stories</div>
+        <h2 class="headline headline-lg">What Our <span class="accent">Customers Say.</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card reveal" data-delay="100">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-body">"Finally switched from cable. Gaming ping went from 60ms to under 8ms. Technician
+            arrived the same day I called."</p>
+          <div class="testi-author">
+            <div class="testi-av">AK</div>
+            <div>
+              <div class="testi-name">Arjun Khanna</div>
+              <div class="testi-role">Resident · Naraina Village</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card featured reveal" data-delay="200">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-body">"Our garment export unit needs reliable upload speeds. FN Solutions' symmetric 500 Mbps
+            handles 12 workstations without any slowdown."</p>
+          <div class="testi-author">
+            <div class="testi-av">RS</div>
+            <div>
+              <div class="testi-name">Ramesh Sehgal</div>
+              <div class="testi-role">Owner · Naraina Industrial Area</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal" data-delay="300">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-body">"Working from home — video calls used to drop constantly. Three months with FN
+            Solutions, not a single dropped call."</p>
+          <div class="testi-author">
+            <div class="testi-av">PV</div>
+            <div>
+              <div class="testi-name">Pooja Verma</div>
+              <div class="testi-role">Consultant · Naraina Phase II</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ TEAM ══════════════════════════════════════════ -->
+  <section class="team section-pad-lg" id="team">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">Leadership</div>
+        <h2 class="headline headline-lg">The Team <span class="accent">Behind FN Solutions.</span></h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal" data-delay="100">
+          <div class="team-av">NK</div>
+          <div class="team-name">Gaurav Tanwar</div>
+          <div class="team-role">Founder &amp; CEO</div>
+          <div class="team-bio">Founded FN Solutions in Naraina, leading its expansion across Delhi. 10+ years in
+            telecom infrastructure.</div>
+          <div class="team-links"><a href="#">LinkedIn</a></div>
+        </div>
+        <div class="team-card reveal" data-delay="200">
+          <div class="team-av">SR</div>
+          <div class="team-name">Sunita Rao</div>
+          <div class="team-role">Network Engineer</div>
+          <div class="team-bio">Designed the fiber backbone and manages network expansion for new Delhi localities.
+          </div>
+          <!-- <div class="team-links"><a href="#">LinkedIn</a></div> -->
+        </div>
+        <div class="team-card reveal" data-delay="300">
+          <div class="team-av">MK</div>
+          <div class="team-name">Manoj Kapoor</div>
+          <div class="team-role">Field Operations Lead</div>
+          <div class="team-bio">Leads installation and field support across all live service areas. Same-day fault
+            resolution record.</div>
+          <!-- <div class="team-links"><a href="#">LinkedIn</a></div> -->
+        </div>
+        <div class="team-card reveal" data-delay="400">
+          <div class="team-av">DP</div>
+          <div class="team-name">Deepika Pant</div>
+          <div class="team-role">Customer Success</div>
+          <div class="team-bio">Manages all customer queries and escalations. Every complaint tracked to closure within
+            24 hours.</div>
+          <!-- <div class="team-links"><a href="#">LinkedIn</a></div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ FAQ ════════════════════════════════════════════ -->
+  <section class="faq section-pad-lg" id="faq">
+    <div class="wrap faq-inner">
+      <div class="faq-sidebar reveal">
+        <div class="kicker">FAQ</div>
+        <h2>Common<br />Questions.</h2>
+        <p>Everything you need to know about FN Solutions.</p>
+        <div class="faq-contact">
+          <p>Speak to our team</p><strong>+91-9999455588</strong><a href="#contact"
+            class="btn btn-outline btn-sm">Send Enquiry</a>
+        </div>
+      </div>
+      <div class="faq-list reveal" data-delay="200">
+        <div class="faq-item"><button class="faq-q">Which areas do you currently serve? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer"><span>We are live in Naraina Village, Naraina Industrial Area, Naraina Phase I &amp;
+              II, West Patel Nagar and parts of Rajouri Garden. Karol Bagh, Moti Nagar, and Punjabi Bagh are coming in
+              2025.</span></div>
+        </div>
+        <div class="faq-item"><button class="faq-q">What is the "3+1" or "12+3" plan format? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer"><span>The number before "+" is months you pay for; the number after is free months.
+              "3+1" means pay 3, get 1 free (4 months total). "12+3" means pay 12, get 3 free (15 months total).</span>
+          </div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Is installation really free? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer"><span>Yes. Installation and the router are included in every plan. No activation fees,
+              no security deposits, no hidden charges of any kind.</span></div>
+        </div>
+        <div class="faq-item"><button class="faq-q">How long does installation take? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer"><span>For residential connections in live areas, installation typically takes 2–3
+              hours. Our technician confirms the timeline at booking.</span></div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Are there any data limits or FUP? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer"><span>No. All plans are truly unlimited — no data caps, no Fair Usage Policy, and no
+              speed reduction after any threshold.</span></div>
+        </div>
+        <div class="faq-item"><button class="faq-q">Can I upgrade or downgrade my plan? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer"><span>Yes. Upgrades can be pro-rated mid-cycle; downgrades take effect at the next
+              renewal.</span></div>
+        </div>
+        <div class="faq-item"><button class="faq-q">How do I report a fault or outage? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer"><span>Call our support line. Our field team covers all live areas and aims for
+              same-day site visits. You reach local engineers directly — not a call centre.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CONTACT ════════════════════════════════════════ -->
+  <section class="cta-section section-pad-lg" id="contact">
+    <div class="cta-bg"></div>
+    <div class="cta-glow"></div>
+    <div class="wrap cta-inner">
+      <div class="cta-text reveal">
+        <div class="kicker" style="color:var(--brand-300);">Get Connected</div>
+        <h2>Ready for Fast<br /><span class="accent">Delhi Fiber?</span></h2>
+        <p>Leave your details and our team will call you within 2 hours to confirm coverage and schedule installation.
+        </p>
+      </div>
+      <div class="cta-form reveal" data-delay="200" id="contactForm">
+        <form class="cta-form reveal" id="enquiry-form" method="post">
+          <input id="cfName" class="cta-field" type="text" placeholder="Full Name" name="fullName" />
+          <input id="cfPhone" class="cta-field" type="tel" placeholder="Mobile Number (10 digits)" name="mobile" />
+          <input id="cfAddress" class="cta-field" type="text" placeholder="Full Address with Pincode" name="address" />
+          <select id="cfPlan" class="cta-field" name="selectedPlan">
+            <option value="Not any Plan Selected">Select a Plan</option>
+          </select>
+          <button class="btn btn-primary btn-full btn-lg" id="formSubmit" type="submit">Request Callback</button>
+        </form>
+
+        <div id="formMsg" class="alert"></div>
+        <p class="cta-disclaimer">We confirm coverage before scheduling. Your information will not be shared with any
+          third party.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════ FOOTER ════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" style="margin-bottom:12px;">
+            <div class="nav-logo-icon">FN</div>
+            <div class="nav-logo-text"><span class="fn" style="color:var(--brand-300)">FN</span><span class="sol"
+                style="color:#fff"> Solutions</span><span class="nav-logo-tag" style="color:rgba(255,255,255,.3)">Delhi
+                · Expanding</span></div>
+          </a>
+          <p>Delhi fiber broadband provider, live in Naraina and expanding across the city.</p>
+          <div class="footer-social"><a href="#">𝕏</a><a href="#">in</a><a href="#">fb</a><a href="#">yt</a></div>
+        </div>
+        <div class="footer-col">
+          <h4>Plans</h4>
+          <ul>
+            <li><a href="#plans">Silver — 100 Mbps</a></li>
+            <li><a href="#plans">Gold — 200 Mbps</a></li>
+            <li><a href="#plans">Gold Pro — 300 Mbps</a></li>
+            <li><a href="#plans">Diamond — 400 Mbps</a></li>
+            <li><a href="#plans">Diamond Pro — 500 Mbps</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#faq">Help &amp; FAQ</a></li>
+            <li><a href="#coverage">Check Coverage</a></li>
+            <li><a href="#">Service Status</a></li>
+            <li><a href="#">Report a Fault</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 FN Solutions. All rights reserved. New Delhi.</span><span><a
+            href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span></div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════ FAB ════════════════════════════════════════════ -->
+  <div class="fab-group">
+    <!-- <a class="fab-wa" href="https://wa.me/919999999999" target="_blank" rel="noopener" aria-label="WhatsApp"
+      data-tip="WhatsApp Us">
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+    </a> -->
+    <!-- <button class="fab-top" id="fabTop" aria-label="Scroll to top" data-tip="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+        stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button> -->
+  </div>
+
+
+  <!-- JS -->
+  <script src="data/plans.js"></script>
+  <script src="js/fab.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/scroll-reveal.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/live-stats.js"></script>
+  <script src="js/plans.js"></script>
+  <script src="js/faq.js"></script>
+  <script src="js/coverage.js"></script>
+  <script src="js/contact-form.js"></script>
+  <script src="js/form-select-plan.js"></script>
+  <script src="js/smooth-scroll.js"></script>
+  <script src="js/card-tilt.js"></script>
+  <script src="js/scroll-top.js"></script>
+
+</body>
+
+</html>

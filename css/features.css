@@ -1,0 +1,101 @@
+/* FN SOLUTIONS — css/features.css */
+.features {
+    background: var(--bg-section-alt)
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5)
+}
+
+.feat-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--r-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--t-slow);
+    position: relative;
+    overflow: hidden
+}
+
+.feat-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--accent-primary);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--t-slow)
+}
+
+.feat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--border-brand)
+}
+
+.feat-card:hover::after {
+    transform: scaleX(1)
+}
+
+.feat-icon-wrap {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--r-md);
+    background: var(--accent-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-5);
+    transition: all var(--t-slow)
+}
+
+.feat-card:hover .feat-icon-wrap {
+    background: var(--accent-primary)
+}
+
+.feat-icon-wrap svg {
+    width: 20px;
+    height: 20px;
+    color: var(--accent-primary);
+    transition: color var(--t-slow)
+}
+
+.feat-card:hover .feat-icon-wrap svg {
+    color: var(--white)
+}
+
+.feat-card h3 {
+    font-size: .9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--space-3)
+}
+
+.feat-card p {
+    font-size: .79rem;
+    color: var(--text-secondary);
+    line-height: 1.75
+}
+
+@media(max-width:900px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:500px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4)
+    }
+
+    .feat-card {
+        padding: var(--space-6) var(--space-5)
+    }
+}

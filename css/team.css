@@ -1,0 +1,111 @@
+/* FN SOLUTIONS — css/team.css */
+.team {
+    background: var(--bg-page)
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-5)
+}
+
+.team-card {
+    background: var(--bg-section-alt);
+    border: 1px solid var(--border-light);
+    border-radius: var(--r-xl);
+    padding: var(--space-6) var(--space-5);
+    text-align: center;
+    transition: all var(--t-slow)
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    background: var(--white);
+    border-color: var(--border-brand)
+}
+
+.team-av {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 800;
+    margin: 0 auto var(--space-4);
+    box-shadow: var(--shadow-brand);
+    letter-spacing: -.02em
+}
+
+.team-name {
+    font-size: .9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 3px
+}
+
+.team-role {
+    font-size: .65rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+    margin-bottom: var(--space-3)
+}
+
+.team-bio {
+    font-size: .75rem;
+    color: var(--text-muted);
+    line-height: 1.65;
+    margin-bottom: var(--space-4)
+}
+
+.team-links {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-2)
+}
+
+.team-links a {
+    font-size: .65rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    padding: 4px 10px;
+    border-radius: var(--r-full);
+    border: 1px solid var(--border-medium);
+    color: var(--text-muted);
+    transition: all var(--t-base)
+}
+
+.team-links a:hover {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+    background: var(--brand-50)
+}
+
+@media(max-width:900px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:440px) {
+    .team-grid {
+        gap: var(--space-3)
+    }
+
+    .team-av {
+        width: 52px;
+        height: 52px
+    }
+}
+
+@media(max-width:480px) {
+    .team-card {
+        padding: var(--space-6) var(--space-4)
+    }
+}
