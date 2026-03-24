@@ -73,7 +73,7 @@
       card.innerHTML = `
         ${isPopular ? `<div class="plan-popular-tag">Most Popular</div>` : ""}
         <div class="plan-tier-badge">${plan.plan}</div>
-        <div class="plan-speed">${plan.speed}<span class="plan-speed-unit"> Mbps</span></div>
+        <div class="plan-speed">${plan.speed}<span class="plan-speed-unit"> MBps</span></div>
         <div class="plan-speed-label">Symmetric fiber speed</div>
         <div class="plan-divider"></div>
         <div class="plan-duration">

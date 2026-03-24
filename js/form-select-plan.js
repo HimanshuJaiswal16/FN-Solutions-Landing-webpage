@@ -17,7 +17,7 @@ Object.keys(groupedPlans).forEach(planName => {
   const plans = groupedPlans[planName];
 
   const optgroup = document.createElement("optgroup");
-  optgroup.label = `${planName} — ${plans[0].speed} Mbps`;
+  optgroup.label = `${planName} — ${plans[0].speed} MBps`;
 
   plans.forEach(p => {
     const option = document.createElement("option");
