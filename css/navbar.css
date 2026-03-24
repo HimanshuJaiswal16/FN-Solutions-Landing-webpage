@@ -40,10 +40,10 @@
 }
 
 .nav-logo-icon {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: var(--r-sm);
-  background: var(--accent-primary);
+  /* background: var(--accent-primary); */
   display: flex;
   align-items: center;
   justify-content: center;
